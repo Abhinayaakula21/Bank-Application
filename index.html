@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Abhi Bank UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>💳 Abhi Bank Dashboard</h1>
+
+    <!-- Create Account -->
+    <div class="card">
+        <input type="number" id="accNo" placeholder="Account Number">
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="balance" placeholder="Initial Balance">
+        <button onclick="createAccount()">Create Account</button>
+    </div>
+
+    <!-- Transactions -->
+    <div class="card">
+        <input type="number" id="amount" placeholder="Enter Amount">
+        <button onclick="deposit()">Deposit</button>
+        <button onclick="withdraw()">Withdraw</button>
+    </div>
+
+    <!-- Display -->
+    <div class="card">
+        <button onclick="display()">Show Account Details</button>
+        <div id="output"></div>
+    </div>
+
+    <!-- 🆕 Transaction History -->
+    <div class="card">
+        <h3>📜 Transaction History</h3>
+        <div id="history"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
